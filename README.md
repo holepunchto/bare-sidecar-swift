@@ -38,7 +38,7 @@ Bare.IPC.on('data', (data) => Bare.IPC.write(data))
 `Sidecar.versions` holds the versions of the components bundled with the sidecar, such as the Bare runtime:
 
 ```swift
-Sidecar.versions["bare"]  // "1.36.2"
+Sidecar.versions["bare"]  // "1.38.0"
 ```
 
 ## License
