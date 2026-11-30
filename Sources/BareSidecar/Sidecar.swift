@@ -77,7 +77,8 @@ public final class Sidecar: AsyncSequence, @unchecked Sendable {
   /// Starts `entry` in a Bare process with an IPC connection to it.
   ///
   /// - Parameters:
-  ///   - entry: The Bare entry point to run.
+  ///   - entry: The Bare entry point to run. A relative path is resolved
+  ///     against the working directory of the process.
   ///   - arguments: The arguments passed to it as `Bare.argv`.
   ///   - stdio: How the standard input, output, and error of the process are
   ///     connected, in that order.
